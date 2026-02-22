@@ -1,4 +1,13 @@
-# <img src="https://storm.tr/assets/images/logodark.png" width="200">
+<p>
+  <picture>
+    <!-- Dark Mode Logo -->
+    <source media="(prefers-color-scheme: dark)" srcset="https://storm.tr/assets/images/logo.png">
+    <!-- Light Mode Logo -->
+    <source media="(prefers-color-scheme: light)" srcset="https://storm.tr/assets/images/logodark.png">
+    <!-- Fallback -->
+    <img src="https://storm.tr/assets/images/logodark.png" width="200">
+  </picture>
+</p>
 
 <img src="https://storm.tr/assets/images/elements/mascotstorm.png" width="300" align="right">
 
